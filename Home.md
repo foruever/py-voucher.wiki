@@ -1,0 +1,3 @@
+1，需要安装Module pymysql，requests，BeautifulSoup，sqlalchemy
+2，首先在数据库中执行py目录下的init.sql,创建好初始表
+3，运行脚本voucher即可进行数据爬取
